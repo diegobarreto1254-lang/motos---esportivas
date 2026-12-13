@@ -1,0 +1,118 @@
+body {
+    background-color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1, h2, h3, h4, h5, p {
+    color: white;
+}
+
+/* BMW - BRANCO */
+.bmw,
+.m1bmw,
+.m2bmw,
+.Branco,
+.hlg,
+.hm,
+.hma {
+    color: white;
+}
+
+/* HONDA - VERMELHO */
+.hn,
+.Hn,
+.m,
+.m2,
+.m3,
+.m4,
+.cf,
+.CF,
+.mr1,
+.mri,
+.segmh,
+.moto3,
+.moto4,
+.rcf {
+    color: red;
+}
+
+/* KAWASAKI - VERDE */
+.kawa,
+.m1K,
+.m2K,
+.m3K,
+.m4K,
+.mriy,
+.m1i,
+.m2i,
+.m3i,
+.m4i {
+    color: green;
+}
+
+/* YAMAHA - AZUL */
+.iniyam,
+.m1yah,
+.m2yah,
+.m3yah,
+.m4yah,
+.mriyah,
+.yahm1,
+.segmyah,
+.m3yahm,
+.m4yahm {
+    color: blue;
+}
+
+/* Textos em branco da Yamaha */
+.pmiyah,
+.yzf,
+.super,
+.r7 {
+    color: white;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background-color: #181818;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Cores ao passar o mouse no menu */
+.menu a.inicio:hover,
+.menu a.sobre:hover {
+    color: gray;
+}
+
+.menu a.honda:hover {
+    color: red;
+}
+
+.menu a.yamaha:hover {
+    color: blue;
+}
+
+.menu a.kawasaki:hover {
+    color: green;
+}
+
+.menu a.bmw:hover {
+    color: white;
+    text-decoration: underline;
+}
+.etecend{
+    color: red;
+    
+}
+.sitev{
+    color: red;
+}
